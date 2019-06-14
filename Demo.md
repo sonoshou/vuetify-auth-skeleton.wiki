@@ -20,3 +20,9 @@
 #### 3. の補足
 
 - 新規ユーザは、 `firebase authentification` の管理ページよりGUI上で「ユーザを追加する」
+
+## テストアカウント
+
+- https://vue-firebase-auth-test-43f9c.firebaseapp.com/mail-signin
+  - email: test@test.com
+  - pass : testtest
