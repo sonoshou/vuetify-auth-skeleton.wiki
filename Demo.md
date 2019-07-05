@@ -1,7 +1,6 @@
 # 概要
 
 - サンプルは以下の３つのアカウント管理及びログイン方法を想定した。
-- https://vue-firebase-auth-test-43f9c.firebaseapp.com/signin
 
 ## ３つのログイン方法
 
